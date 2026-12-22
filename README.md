@@ -1,7 +1,5 @@
 # mcpwrap
 
-**Live:** https://mcp-forge-black.vercel.app
-
 ![mcpwrap landing page](docs/screenshot.png)
 
 Turn any REST API into an MCP server in 10 seconds.
